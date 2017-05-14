@@ -1,7 +1,7 @@
 # CoreWars Wiki
 ## Dependencies
 
-![](https://www.spigotmc.org/attachments/corewars-d-png.239194/)
+### List
 
 * Skript
 * Holographic Displays
