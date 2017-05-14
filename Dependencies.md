@@ -1,7 +1,5 @@
 # CoreWars Wiki
-## Installation
-
-### Dependencies
+## Dependencies
 
 ![](https://www.spigotmc.org/attachments/corewars-d-png.239194/)
 
