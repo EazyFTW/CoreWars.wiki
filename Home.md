@@ -1,6 +1,5 @@
 # CoreWars Wiki
+## Home
 
-## Welcome to the CoreWars wiki!
-
-### ### Pages:
+######Pages:
 - Installation
