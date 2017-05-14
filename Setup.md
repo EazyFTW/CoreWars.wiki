@@ -1,0 +1,4 @@
+# CoreWars Wiki
+## Setup
+
+WIP
