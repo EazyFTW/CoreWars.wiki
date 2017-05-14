@@ -2,4 +2,4 @@
 ## Home
 
 ### Pages:
-- Installation
+- [Dependencies](https://github.com/EazyFTW/CoreWars/wiki/Dependencies)
