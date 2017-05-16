@@ -5,4 +5,4 @@
 
 |Command|Default Permission|Description| 
 |-+-+-|
-/cw help|cw.admin|Help command
+|/cw help|cw.admin|Help command|
