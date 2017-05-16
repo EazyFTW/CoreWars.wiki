@@ -1,8 +1,8 @@
-# CoreWars Wiki
-## Commands
+* CoreWars Wiki
+** Commands
 
-### Commands List:
+*** Commands List:
 
 |Command|Default Permission|Description| 
-|-+-|
+|-+-+-|
 /cw help|cw.admin|Help command
