@@ -10,5 +10,5 @@
 |-+-+-|
 |/cw help|cw.admin|Help command.|
 |/cw start-game|cw.admin|Starts the game if 2 people are ingame.|
-|/cw setcore <red:blue> |cw.admin|Sets the core block|
+|/cw setcore <red> or <blue>|cw.admin|Sets the core block|
 |/cw help|cw.admin|Help command|
