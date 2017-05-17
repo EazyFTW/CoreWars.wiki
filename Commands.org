@@ -10,10 +10,10 @@
 |Command|Default Permission|Description| 
 |-+-+-|
 |/cw help|cw.admin|Help command.|
-|/cw start-game|cw.admin|Starts the game if 2 people are ingame.|
+|/cw start-game|cw.admin|Starts the game if 2 people are ingame. Automatically starts the game if two people join.|
 |/cw setcore <red;blue>|cw.admin|Sets the core block.|
 |/cw setlobby|cw.admin|Sets the lobby.|
-|/cw setspawn <red;blue>|cw.admin|Sets a teams spawn.|
+|/cw setspawn <red;blue>|cw.admin|Sets a team's spawn.|
 |/cw setgen <diamond;emerald> <1;2>|cw.admin|Sets the gens.|
-|/cw setigen <red;blue>|cw.admin|Sets the item gens for red or blue.|
+|/cw setigen <red;blue>|cw.admin|Sets the item gen's for red or blue.|
 |/cw reload|cw.admin|Reloads CoreWars.|
