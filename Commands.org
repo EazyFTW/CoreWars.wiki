@@ -11,9 +11,9 @@
 |-+-+-|
 |/cw help|cw.admin|Help command.|
 |/cw start-game|cw.admin|Starts the game if 2 people are ingame.|
-|/cw setcore <red> or <blue>|cw.admin|Sets the core block.|
+|/cw setcore <red;blue>|cw.admin|Sets the core block.|
 |/cw setlobby|cw.admin|Sets the lobby.|
-|/cw setspawn <red> or <blue>|cw.admin|Sets a teams spawn.|
-|/cw setgen <diamond> or <emerald> <1> or <2>|cw.admin|Sets the gens.|
-|/cw setigen <red> or <blue>|cw.admin|Sets the item gens for red or blue.|
+|/cw setspawn <red;blue>|cw.admin|Sets a teams spawn.|
+|/cw setgen <diamond;emerald> <1;2>|cw.admin|Sets the gens.|
+|/cw setigen <red;blue>|cw.admin|Sets the item gens for red or blue.|
 |/cw reload|cw.admin|Reloads CoreWars.|
