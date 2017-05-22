@@ -7,9 +7,18 @@
 
 /- [argument] indicates the argument is optional./
 
+Normal Help Cmd:
+
 |Command|Default Permission|Description| 
 |-+-+-|
-|/cw help|cw.admin|Help command.|
+|/cw help|No Perm Needed|Help command.|
+|/cw play|No Perm Needed|Open the Play GUI.|
+|/cw join|No Perm Needed|Join the game.|
+|/cw Leave|No Perm Needed|Leave the game.|
+
+
+Admin Help Cmd:
+|/cw admin help|cw.admin|Admin Help command.|
 |/cw start-game|cw.admin|Starts the game if 2 people are ingame. Automatically starts the game if two people join.|
 |/cw setcore <red;blue>|cw.admin|Sets the core block.|
 |/cw setlobby|cw.admin|Sets the lobby.|
