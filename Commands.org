@@ -21,3 +21,5 @@ Admin Help Cmd:
 |/cw start-game|cw.admin|Starts the game if 2 people are ingame. Automatically starts the game if two people join.|
 |/cw setup|cw.admin|Setup the game.|
 |/cw reload|cw.admin|Reload CoreWars.|
+
+*Last Edited: 8:22 CST 5/23/17*
