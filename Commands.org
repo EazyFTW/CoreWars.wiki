@@ -20,6 +20,7 @@ Admin Help Cmd:
 |/cw admin help|cw.admin|Admin Help command.|
 |/cw start-game|cw.admin|Starts the game if 2 people are ingame. Automatically starts the game if two people join.|
 |/cw setup|cw.admin|Setup the game.|
+|/cw setmv|cw.admin|Setup the mystery vault's location.|
 |/cw reload|cw.admin|Reload CoreWars.|
 
-*Last Edited: 8:22 CST 5/23/17*
+*Last Edited: 11:19AM CST 6/3/17*
