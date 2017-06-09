@@ -19,4 +19,4 @@ Click [here](https://github.com/EazyFTW/CoreWars/wiki/Installation) to lean how 
 
 I might have missed some dependencies if it does not work msg me for help.
 
-*Last Edited: 2:58AM CST 6/9/17*
+**Last Edited: 2:58AM CST 6/9/17**
