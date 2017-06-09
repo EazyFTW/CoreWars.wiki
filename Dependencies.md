@@ -11,6 +11,7 @@
 * SkRayFall
 * Citizens
 * Skellet
+* Vault
 
 [Click here for a download to all of the Skript Depends that I use.](http://eazyftw.com/cw/DEPENDS_UP.zip)
 
