@@ -12,7 +12,7 @@
 * Citizens
 * Skellet
 
-[Click here for a download to all of the Skript Depends that I use.](http://eazyftw.com/cw/DEP2.zip)
+[Click here for a download to all of the Skript Depends that I use.](http://eazyftw.com/cw/DEPENDS_UP.zip)
 
 Click [here](https://github.com/EazyFTW/CoreWars/wiki/Installation) to lean how to Install the plugin.
 
